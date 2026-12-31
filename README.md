@@ -25,7 +25,7 @@ The page is deliberately ASCII-only. Keep replacement copy free of non-ASCII cha
 - Strict black-and-white editorial design
 - Large CSS-only hero typography
 - Animated vector seal drawn with Canvas 2D; click it to invert the seal
-- Live countdown to the next January 1
+- Fixed T- / T+ counter for New Year 2027, switching from time remaining to elapsed time at midnight
 - Scroll progress indicator and pure CSS hover states
 - Responsive layout for desktop, tablet, and mobile
 - Reduced-motion support
