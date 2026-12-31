@@ -2,7 +2,7 @@
 
 A separate, monochrome, ASCII-only New Year celebration page in the visual spirit of `lead`.
 
-- Live site: <https://goggs77.github.io/new-year/>
+- Deployment status: not deployed yet
 - Entry point: `index.html`
 - No build step, frameworks, external fonts, or external assets
 
@@ -29,7 +29,3 @@ The page is deliberately ASCII-only. Keep replacement copy free of non-ASCII cha
 - Scroll progress indicator and pure CSS hover states
 - Responsive layout for desktop, tablet, and mobile
 - Reduced-motion support
-
-## Publishing
-
-GitHub Pages serves the repository root from `main`.
